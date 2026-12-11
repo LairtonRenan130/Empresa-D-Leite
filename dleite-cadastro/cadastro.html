@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cadastro — D'Leite</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">D'<span>Leite</span></a>
+    <nav><ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="cadastro.html" class="ativo">Cadastrar</a></li>
+      <li><a href="conta.html">Sua conta</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="titulo">
+        <h2>Novo cadastro</h2>
+        <p>O seu telefone é o mais importante: é com ele que você entra depois em Sua conta.</p>
+      </div>
+
+      <form class="form-box" id="form" novalidate>
+        <label for="telefone">Telefone / WhatsApp</label>
+        <input id="telefone" name="telefone" type="tel" inputmode="numeric" placeholder="(00) 00000-0000" autocomplete="tel" autofocus>
+        <span class="dica">Guarde este número: ele é a sua entrada em Sua conta.</span>
+        <span class="msg-erro" data-erro="telefone"></span>
+
+        <label for="nome">Nome completo</label>
+        <input id="nome" name="nome" type="text" autocomplete="name">
+        <span class="msg-erro" data-erro="nome"></span>
+
+        <label for="email">E-mail <span class="opcional">(opcional)</span></label>
+        <input id="email" name="email" type="email" autocomplete="email">
+        <span class="msg-erro" data-erro="email"></span>
+
+        <div class="linha tres">
+          <div>
+            <label for="cep">CEP</label>
+            <input id="cep" name="cep" type="text" inputmode="numeric" placeholder="00000-000" maxlength="9" autocomplete="postal-code">
+            <span class="msg-erro" data-erro="cep"></span>
+          </div>
+          <div>
+            <label for="cidade">Cidade</label>
+            <input id="cidade" name="cidade" type="text" autocomplete="address-level2">
+            <span class="msg-erro" data-erro="cidade"></span>
+          </div>
+          <div>
+            <label for="estado">Estado</label>
+            <select id="estado" name="estado"><option value="">UF</option></select>
+            <span class="msg-erro" data-erro="estado"></span>
+          </div>
+        </div>
+
+        <div class="acoes">
+          <button class="btn" type="submit" id="salvar">Cadastrar cliente</button>
+          <a class="btn ghost" href="conta.html">Sua conta</a>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 D'Leite — Projeto acadêmico</footer>
+<script src="js/app.js"></script>
+</body>
+</html>

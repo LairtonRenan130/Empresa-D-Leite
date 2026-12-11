@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sua conta — D'Leite</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a href="index.html" class="logo">D'<span>Leite</span></a>
+    <nav><ul>
+      <li><a href="index.html">Início</a></li>
+      <li><a href="cadastro.html">Cadastrar</a></li>
+      <li><a href="conta.html" class="ativo">Sua conta</a></li>
+    </ul></nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="titulo">
+        <span class="badge">Sua conta</span>
+        <h2>Veja o seu pedido</h2>
+        <p>Digite o telefone do seu cadastro para ver e alterar os seus pedidos.</p>
+      </div>
+
+      <form class="form-box" id="form-entrar" novalidate>
+        <label for="tel-entrar">Seu telefone / WhatsApp</label>
+        <input id="tel-entrar" name="telefone" type="tel" inputmode="numeric" placeholder="(00) 00000-0000" autocomplete="tel">
+        <span class="msg-erro" data-erro="telefone"></span>
+        <div class="acoes">
+          <button class="btn" type="submit" id="entrar">Ver meus pedidos</button>
+          <a class="btn ghost" href="cadastro.html">Ainda não tenho cadastro</a>
+        </div>
+      </form>
+
+      <div class="pedidos-box" id="area-pedidos" hidden>
+        <div class="conta-topo">
+          <h3 id="ola"></h3>
+          <button class="btn ghost sm" type="button" id="sair">Sair</button>
+        </div>
+        <div id="pedidos"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 D'Leite — Projeto acadêmico</footer>
+<script src="js/app.js"></script>
+</body>
+</html>
